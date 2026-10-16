@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Jaime Andrés Chaves  
-### Chief Data & Innovation Officer | Data-Driven & AI-Enabled Growth Strategist  
+### Data Scientist - MBA | Data-Driven & AI-Enabled Growth Strategist  
 [🌐 nodo.live](https://nodo.live) | [🔗 LinkedIn](https://www.linkedin.com/in/jaime-andres-chaves-reina/) | [📂 GitHub](https://github.com/jaimechavesnodo)
 
 ---
