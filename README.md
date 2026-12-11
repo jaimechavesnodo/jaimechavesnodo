@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Jaime Andrés Chaves  
+# 👋 Hi, I'm Jaime Chaves  
 ### Data Scientist - MBA | Data-Driven & AI-Enabled Growth Strategist  
 [🌐 nodo.live](https://nodo.live) | [🔗 LinkedIn](https://www.linkedin.com/in/jaime-andres-chaves-reina/) | [📂 GitHub](https://github.com/jaimechavesnodo)
 
@@ -69,7 +69,7 @@ Thanks for visiting my profile 👋
 
 ***
 
-# 👋 Hola, soy Jaime Andrés Chaves  
+# 👋 Hola, soy Jaime Chaves  
 ### Chief Data & Innovation Officer | Data‐Driven & AI‐Enabled Growth Strategist  
 [🌐 nodo.live](https://nodo.live) | [🔗 LinkedIn](https://www.linkedin.com/in/jaime-andres-chaves-reina/) | [📂 GitHub](https://github.com/jaimechavesnodo)
 
